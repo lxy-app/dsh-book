@@ -1,0 +1,4 @@
+# esbuild 的安装脚本不执行：VitePress 构建已验证不需要它。
+# 如需运行该脚本，把它改成 true 再执行 pnpm install。
+allowBuilds:
+  esbuild: false

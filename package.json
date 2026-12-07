@@ -1,0 +1,16 @@
+{
+  "name": "dsh-book",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "DeepSeek Harness 学习笔记书稿工程",
+  "scripts": {
+    "docs:dev": "vitepress dev --host 127.0.0.1 --port 5173",
+    "docs:build": "vitepress build",
+    "docs:preview": "vitepress preview --host 127.0.0.1 --port 4173"
+  },
+  "devDependencies": {
+    "vitepress": "^1.6.4",
+    "vue": "^3.5.42"
+  }
+}
